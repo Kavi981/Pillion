@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 96" width="100%" height="100%">
+  <defs>
+    <!-- Warm Golden-Amber Badge Gradient -->
+    <linearGradient id="logoBadgeGrad" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FCD34D" />
+      <stop offset="35%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+
+    <!-- Top Gloss Highlight -->
+    <linearGradient id="logoGloss" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Road Surface Gradient -->
+    <linearGradient id="logoRoadGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF08A" stop-opacity="0.8" />
+      <stop offset="50%" stop-color="#FDE047" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.2" />
+    </linearGradient>
+
+    <!-- Drop Shadow -->
+    <filter id="logoShadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3.5" flood-color="#000000" flood-opacity="0.4" />
+    </filter>
+  </defs>
+
+  <!-- Pillion Emblem Group -->
+  <g transform="translate(8, 8)">
+    <!-- Squircle Badge -->
+    <rect x="0" y="0" width="80" height="80" rx="22" fill="url(#logoBadgeGrad)" filter="url(#logoShadow)" />
+    <rect x="0" y="0" width="80" height="40" rx="22" fill="url(#logoGloss)" />
+
+    <!-- S-Curve Winding Road in Background -->
+    <path
+      d="M 56 6 
+         C 59 18, 52 25, 46 30
+         C 38 35, 34 41, 28 48
+         C 21 57, 12 65, 5 74
+         L 5 80
+         C 16 71, 28 60, 36 53
+         C 43 47, 50 40, 56 33
+         C 63 25, 67 15, 64 6 Z"
+      fill="url(#logoRoadGrad)"
+    />
+
+    <!-- Motorcycle with Rider & Pillion (Silhouette) -->
+    <g fill="#111827" transform="scale(0.66) translate(6, 4)">
+      <!-- Rear Wheel -->
+      <circle cx="38" cy="85" r="13" stroke="#111827" stroke-width="4" fill="none" />
+      <circle cx="38" cy="85" r="5" fill="#111827" />
+
+      <!-- Front Wheel -->
+      <circle cx="86" cy="85" r="13" stroke="#111827" stroke-width="4" fill="none" />
+      <circle cx="86" cy="85" r="5" fill="#111827" />
+
+      <!-- Chassis / Frame / Tank -->
+      <path
+        d="M 38 85 
+           L 50 74 
+           L 66 74 
+           L 86 85 
+           L 74 68 
+           L 62 68 
+           L 52 70 
+           L 42 80 
+           Z"
+      />
+      <!-- Exhaust Pipe -->
+      <path
+        d="M 50 82 L 38 87 L 32 87"
+        stroke="#111827"
+        stroke-width="3"
+        stroke-linecap="round"
+      />
+      <!-- Front Fork & Handlebars -->
+      <path
+        d="M 86 85 L 73 62 L 70 58"
+        stroke="#111827"
+        stroke-width="3.5"
+        stroke-linecap="round"
+      />
+
+      <!-- Driver (Front Rider) -->
+      <circle cx="66" cy="46" r="6.5" />
+      <path
+        d="M 66 52 
+           L 60 67 
+           L 54 75 
+           L 62 75 
+           L 68 66 
+           L 71 58 
+           Z"
+      />
+      <path
+        d="M 64 55 L 71 60"
+        stroke="#111827"
+        stroke-width="3"
+        stroke-linecap="round"
+      />
+
+      <!-- Pillion Passenger (Sitting Behind) -->
+      <circle cx="51" cy="48" r="6" />
+      <path
+        d="M 51 54 
+           L 46 68 
+           L 42 76 
+           L 48 76 
+           L 52 67 
+           L 55 56 
+           Z"
+      />
+      <path
+        d="M 50 58 L 60 62"
+        stroke="#111827"
+        stroke-width="2.8"
+        stroke-linecap="round"
+      />
+    </g>
+  </g>
+
+  <!-- Typography: PILLION Wordmark -->
+  <text
+    x="108"
+    y="52"
+    fill="#FFFFFF"
+    font-family="'Cabinet Grotesk', 'Plus Jakarta Sans', system-ui, sans-serif"
+    font-size="38"
+    font-weight="900"
+    letter-spacing="0.04em"
+  >Pillion</text>
+
+  <!-- Tagline -->
+  <text
+    x="110"
+    y="72"
+    fill="#F59E0B"
+    font-family="'Plus Jakarta Sans', system-ui, sans-serif"
+    font-size="11"
+    font-weight="700"
+    letter-spacing="0.22em"
+  >RIDE TOGETHER • GO ANYWHERE</text>
+</svg>

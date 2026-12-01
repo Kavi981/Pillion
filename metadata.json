@@ -1,0 +1,6 @@
+{
+  "name": "Pillion - Peer-to-Peer Transit & Seat Sharing",
+  "description": "Hybrid peer-to-peer travel and seat-sharing platform bridging daily commute and intercity road trips with trust verification, live tracking, and secure chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
