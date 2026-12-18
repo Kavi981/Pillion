@@ -113,7 +113,7 @@ export function LoginPage() {
                   type="email"
                   autoComplete="email"
                   {...register('email')}
-                  placeholder="you@example.com"
+                  placeholder="Enter your Email"
                   className="w-full pl-10 pr-3.5 py-2.5 rounded-xl bg-[#F5F7FA] dark:bg-[#0B1620] border border-slate-200 dark:border-[#1E3548] text-sm text-[#102B3F] dark:text-white focus:outline-none focus:ring-2 focus:ring-[#18A999]"
                 />
               </div>

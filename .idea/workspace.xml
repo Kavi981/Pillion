@@ -4,30 +4,94 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0f688af2-b9bf-42ce-8910-a1c018801bec" name="Changes" comment="" />
+    <list default="true" id="0f688af2-b9bf-42ce-8910-a1c018801bec" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/PillionApplication.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/PillionApplication.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/common/ApiResponse.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/common/ApiResponse.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/common/AppException.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/common/AppException.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/common/DtoMapper.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/common/DtoMapper.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/common/GlobalExceptionHandler.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/common/GlobalExceptionHandler.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/common/RouteEstimator$RouteMetrics.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/common/RouteEstimator$RouteMetrics.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/common/RouteEstimator.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/common/RouteEstimator.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/admin/AdminController$ClaimAdminRequest.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/admin/AdminController$ClaimAdminRequest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/admin/AdminController$SuspendUserRequest.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/admin/AdminController$SuspendUserRequest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/admin/AdminController.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/admin/AdminController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/admin/PlatformSetting.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/admin/PlatformSetting.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/admin/PlatformSettingRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/admin/PlatformSettingRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/auth/AuthController$LoginRequest.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/auth/AuthController$LoginRequest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/auth/AuthController$RegisterRequest.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/auth/AuthController$RegisterRequest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/auth/AuthController.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/auth/AuthController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/auth/AuthService.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/auth/AuthService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/booking/Booking.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/booking/Booking.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/booking/BookingController$CreateBookingRequest.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/booking/BookingController$CreateBookingRequest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/booking/BookingController.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/booking/BookingController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/booking/BookingRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/booking/BookingRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/booking/BookingService.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/booking/BookingService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/booking/BookingStatus.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/booking/BookingStatus.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/health/HealthController.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/health/HealthController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/notification/Notification.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/notification/Notification.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/notification/NotificationController.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/notification/NotificationController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/notification/NotificationRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/notification/NotificationRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/notification/NotificationService.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/notification/NotificationService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/notification/NotificationType.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/notification/NotificationType.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/review/Review.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/review/Review.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/review/ReviewController$CreateReviewRequest.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/review/ReviewController$CreateReviewRequest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/review/ReviewController.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/review/ReviewController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/review/ReviewRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/review/ReviewRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/ride/Ride.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/ride/Ride.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/ride/RideController$PublishRideRequest.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/ride/RideController$PublishRideRequest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/ride/RideController.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/ride/RideController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/ride/RideRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/ride/RideRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/ride/RideService.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/ride/RideService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/ride/RideStatus.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/ride/RideStatus.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/user/User.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/user/User.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/user/UserController$ProfileUpdateRequest.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/user/UserController$ProfileUpdateRequest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/user/UserController.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/user/UserController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/user/UserRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/user/UserRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/user/UserRole.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/user/UserRole.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/vehicle/Vehicle.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/vehicle/Vehicle.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/vehicle/VehicleController$VehicleRequest.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/vehicle/VehicleController$VehicleRequest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/vehicle/VehicleController.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/vehicle/VehicleController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/vehicle/VehicleRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/vehicle/VehicleRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/vehicle/VehicleType.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/module/vehicle/VehicleType.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/security/JwtAuthenticationFilter.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/security/JwtAuthenticationFilter.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/security/JwtService.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/security/JwtService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/security/SecurityConfig.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/security/SecurityConfig.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/pillion/security/UserPrincipal.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/pillion/security/UserPrincipal.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/assets/images/hero_roadtrip_coastal_1796629066182.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/layout/PublicLayout.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/layout/PublicLayout.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/LandingPage.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/LandingPage.tsx" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 2
-}]]></component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
   <component name="ProjectId" id="3N8kGgFcvvmdVunjWPwUXMzn53U" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "ignore.virus.scanning.warn.message": "true",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "K:/Pillion Original"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.PillionApplication.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;K:/Pillion Original&quot;
   }
-}]]></component>
+}</component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="0f688af2-b9bf-42ce-8910-a1c018801bec" name="Changes" comment="" />

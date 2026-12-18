@@ -13,7 +13,7 @@ import type { ApiResponse, RideDTO } from '../shared/types';
 import { PublicLayout } from '../components/layout/PublicLayout';
 import { RideCard } from '../components/ui/RideCard';
 
-const HERO_IMAGE = '/src/assets/images/hero_roadtrip_coastal_1796629066182.jpg';
+const HERO_IMAGE = '/src/assets/images/LandingImage.jpg';
 
 export function LandingPage() {
   const navigate = useNavigate();

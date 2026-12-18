@@ -119,7 +119,7 @@ export function RegisterPage() {
                   type="text"
                   autoComplete="name"
                   {...register('fullName')}
-                  placeholder="Jordan Rivera"
+                  placeholder="Enter your Name"
                   className="w-full pl-10 pr-3.5 py-2.5 rounded-xl bg-[#F5F7FA] dark:bg-[#0B1620] border border-slate-200 dark:border-[#1E3548] text-sm text-[#102B3F] dark:text-white focus:outline-none focus:ring-2 focus:ring-[#18A999]"
                 />
               </div>
@@ -143,7 +143,7 @@ export function RegisterPage() {
                     type="email"
                     autoComplete="email"
                     {...register('email')}
-                    placeholder="jordan@example.com"
+                    placeholder="Enter your Email"
                     className="w-full pl-10 pr-3.5 py-2.5 rounded-xl bg-[#F5F7FA] dark:bg-[#0B1620] border border-slate-200 dark:border-[#1E3548] text-sm text-[#102B3F] dark:text-white focus:outline-none focus:ring-2 focus:ring-[#18A999]"
                   />
                 </div>
@@ -166,7 +166,7 @@ export function RegisterPage() {
                     type="tel"
                     autoComplete="tel"
                     {...register('phone')}
-                    placeholder="+1 (415) 555-0190"
+                    placeholder="Enter your Number"
                     className="w-full pl-10 pr-3.5 py-2.5 rounded-xl bg-[#F5F7FA] dark:bg-[#0B1620] border border-slate-200 dark:border-[#1E3548] text-sm text-[#102B3F] dark:text-white focus:outline-none focus:ring-2 focus:ring-[#18A999]"
                   />
                 </div>

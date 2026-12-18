@@ -170,7 +170,7 @@ export function PublicLayout({ children }: { children: ReactNode }) {
           </div>
 
           <div className="mt-8 pt-6 border-t border-slate-100 dark:border-[#1E3548] flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400">
-            <p>© {new Date().getFullYear()} PILLION Mobility. All rights reserved.</p>
+            <p>© {new Date().getFullYear()} PILLION. All rights reserved.</p>
             <p>Built for shared highway journeys and trusted road companions.</p>
           </div>
         </div>
